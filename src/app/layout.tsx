@@ -1,5 +1,10 @@
 import type { Metadata } from "next";
 import { Anton, Inter, JetBrains_Mono } from "next/font/google";
+import { AnnouncementBar } from "@/components/layout/AnnouncementBar";
+import { CartDrawer } from "@/components/layout/CartDrawer";
+import { Footer } from "@/components/layout/Footer";
+import { Navbar } from "@/components/layout/Navbar";
+import { CartProvider } from "@/hooks/useCart";
 import "./globals.css";
 
 const anton = Anton({
@@ -47,11 +52,9 @@ export default function RootLayout({
   return (
     <html lang="id" className={`${anton.variable} ${inter.variable} ${jetbrains.variable}`}>
       <head>
-        <script
-          dangerouslySetInnerHTML={{
-            __html: "document.documentElement.classList.add('js')",
-          }}
-        />
+        <noscript>
+          <style>{`.reveal{opacity:1 !important;transform:none !important}`}</style>
+        </noscript>
       </head>
       <body>
         <a
@@ -60,7 +63,26 @@ export default function RootLayout({
         >
           Lewati ke konten
         </a>
-        <div id="konten">{children}</div>
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{
+            __html: JSON.stringify({
+              "@context": "https://schema.org",
+              "@type": "Organization",
+              name: "MONOLIT",
+              url: process.env.NEXT_PUBLIC_SITE_URL ?? "http://localhost:3000",
+              description:
+                "Brand streetwear independen dengan siluet oversized dan boxy, bahan heavyweight, dan desain minimal yang tegas.",
+            }),
+          }}
+        />
+        <CartProvider>
+          <AnnouncementBar />
+          <Navbar />
+          <main id="konten">{children}</main>
+          <Footer />
+          <CartDrawer />
+        </CartProvider>
       </body>
     </html>
   );

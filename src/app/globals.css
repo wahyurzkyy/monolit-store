@@ -96,7 +96,7 @@
     animation-play-state: paused;
   }
 
-  .js .reveal {
+  .reveal {
     opacity: 0;
     transform: translateY(22px);
     transition:
@@ -104,7 +104,7 @@
       transform 500ms cubic-bezier(0.22, 1, 0.36, 1);
   }
 
-  .js .reveal.is-visible {
+  .reveal.is-visible {
     opacity: 1;
     transform: none;
   }
@@ -165,7 +165,7 @@
     scroll-behavior: auto !important;
   }
 
-  .js .reveal {
+  .reveal {
     opacity: 1;
     transform: none;
   }

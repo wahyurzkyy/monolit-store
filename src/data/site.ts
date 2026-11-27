@@ -10,7 +10,7 @@ export const site = {
   instagram: "",
   address: "",
   hours: "",
-} as const;
+};
 
 export function isConfigured(value: string | undefined): value is string {
   return Boolean(value && value.trim().length > 0);

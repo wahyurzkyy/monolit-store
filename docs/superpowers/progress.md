@@ -14,3 +14,25 @@ Plan: `docs/superpowers/plans/2026-11-27-monolit-store.md`
 
 ## Tasks
 
+
+## Tasks (completed)
+
+- [x] Task 1: Foundation, design tokens, app shell.
+- [x] Task 2: Tipe, data produk, integritas aset (15 gambar).
+- [x] Task 3: Logika murni cart, katalog, WhatsApp, validasi (62 test).
+- [x] Task 4: UI primitives, layout, cart provider, overlays.
+- [x] Task 5: Homepage lengkap.
+- [x] Task 6: Katalog, search, filter, sort, halaman kategori.
+- [x] Task 7: Detail produk (galeri, variant, size guide, accordion, related, JSON-LD).
+- [x] Task 8: Halaman keranjang dan persistensi.
+- [x] Task 9: Checkout dan WhatsApp (fallback salin pesan).
+- [x] Task 10: Tentang, kontak, FAQ, kebijakan, syarat & ketentuan, 404.
+- [x] Task 11: SEO (metadata, sitemap, robots, JSON-LD), aksesibilitas, performance.
+- [x] Task 12: QA, visual review, README.
+
+## Hasil QA
+
+- Build: sukses, 15 PDP di-prerender.
+- Test: 62/62 lulus.
+- Browser: homepage, katalog, PDP, cart, checkout, konten - tanpa console error; tanpa broken image setelah scroll.
+- Kontak belum dikonfigurasi: ditampilkan jujur.

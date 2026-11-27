@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function NotFound() {
   return (
-    <main className="flex min-h-screen flex-col items-center justify-center gap-8 bg-ink px-6 text-center text-bone">
+    <section className="flex min-h-[70vh] flex-col items-center justify-center gap-8 bg-ink px-6 py-24 text-center text-bone">
       <p className="font-mono text-xs uppercase tracking-[0.3em] text-concrete">Error 404</p>
       <h1 className="font-display text-6xl uppercase leading-none sm:text-8xl">
         Halaman
@@ -27,6 +27,6 @@ export default function NotFound() {
           Lihat katalog
         </Link>
       </div>
-    </main>
+    </section>
   );
 }
