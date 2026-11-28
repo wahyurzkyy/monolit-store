@@ -137,3 +137,4 @@ Test mencakup format rupiah, filter/sort/search katalog, cart reducer, WhatsApp 
 ## Deployment
 
 Target Node/Vercel standar (bukan static export). Set `NEXT_PUBLIC_SITE_URL` ke domain produksi untuk metadata, sitemap, dan JSON-LD. Isi `src/data/site.ts` sebelum publikasi.
+# monolit-store
